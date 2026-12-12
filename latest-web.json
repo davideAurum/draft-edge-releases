@@ -3,23 +3,23 @@
   "version": 1,
   "product": "Draft Edge",
   "release": {
-    "version": "1.7.0",
-    "tag": "web-v1.7.0",
-    "notesUrl": "https://github.com/davideAurum/draft-edge-releases/releases/tag/web-v1.7.0",
+    "version": "1.8.1",
+    "tag": "web-v1.8.1",
+    "notesUrl": "https://github.com/davideAurum/draft-edge-releases/releases/tag/web-v1.8.1",
     "packages": [
       {
         "kind": "app",
-        "file": "DraftEdge-1.7.0.zip",
-        "bytes": 3455478,
-        "sha256": "2b7b5d59b54b9fc9bb29a8d0d7ce396a91269fca10393cf64a7e6fd1a1fe9b06",
-        "url": "https://github.com/davideAurum/draft-edge-releases/releases/download/web-v1.7.0/DraftEdge-1.7.0.zip"
+        "file": "DraftEdge-1.8.1.zip",
+        "bytes": 3484686,
+        "sha256": "384848e6626a283909a040f0537abe2e7e1e6b4922621cf475c3e5e521d088e8",
+        "url": "https://github.com/davideAurum/draft-edge-releases/releases/download/web-v1.8.1/DraftEdge-1.8.1.zip"
       },
       {
         "kind": "portable",
-        "file": "DraftEdge-1.7.0-portable-win-x64.zip",
-        "bytes": 14550485,
-        "sha256": "56a6873ee17f259ae5f68f69318c81b4ec8be9e0804cc80be2b5e267260174d4",
-        "url": "https://github.com/davideAurum/draft-edge-releases/releases/download/web-v1.7.0/DraftEdge-1.7.0-portable-win-x64.zip"
+        "file": "DraftEdge-1.8.1-portable-win-x64.zip",
+        "bytes": 14579698,
+        "sha256": "d9e6403eea29f1fcd1c0eb2189da0767492aab771bd84253b395a24e78417671",
+        "url": "https://github.com/davideAurum/draft-edge-releases/releases/download/web-v1.8.1/DraftEdge-1.8.1-portable-win-x64.zip"
       }
     ]
   }
